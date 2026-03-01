@@ -1,13 +1,59 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family:'Inter', sans-serif;
+}
+a{
+    color: rgb(79, 192, 237);
+    text-decoration: none;
+}
+.header{
+    padding: 20px;
+}
+.addContainer{
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+.addContainer input{
+    border: solid black 1px;
+    border-radius: 30px;
+    padding: 5px;
+    margin: 20 0;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+nav {
+    padding: 15px;
+    display: flex;
+    gap: 20px;
+}
+
+.addBtn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.favourite-btn.disabled,.favourite-btn1.disabled{
+    background-color: gray;
+    color: black;
+}
+.favourite-btn{
+    background-color: #007bff;
+    padding: 5px;
+    border-radius: 30px;
+}
+.favourite-btn1 {
+    background-color: red;
+    padding: 5px;
+    border-radius: 30px;
+}
+table{
+    margin-top: 20px;
+    
 }
